@@ -1,0 +1,6 @@
+{
+  "name": "For Haydi",
+  "description": "An interactive 3D typographic blooming rose woven from romantic phrases in 120 languages, personalized for Haydi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

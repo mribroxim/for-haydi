@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-ui: 'Quicksand', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-ui);
+    background: radial-gradient(
+      ellipse at 50% 44%,
+      #271026 0%,
+      #170917 44%,
+      #0c040d 78%,
+      #070208 100%
+    );
+  }
+}
+
+.font-romantic {
+  font-family: var(--font-serif);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+/* Soundwave animation for audio playback */
+@keyframes soundwave-bar {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-soundwave-1 {
+  animation: soundwave-bar 0.72s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.animate-soundwave-2 {
+  animation: soundwave-bar 0.58s cubic-bezier(0.4, 0, 0.2, 1) 0.14s infinite;
+}
+.animate-soundwave-3 {
+  animation: soundwave-bar 0.68s cubic-bezier(0.4, 0, 0.2, 1) 0.26s infinite;
+}
+.animate-soundwave-4 {
+  animation: soundwave-bar 0.62s cubic-bezier(0.4, 0, 0.2, 1) 0.08s infinite;
+}
+
+/* Subtle custom scrollbar for the language drawer */
+.rose-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.rose-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.rose-scroll::-webkit-scrollbar-thumb {
+  background: rgba(244, 114, 182, 0.25);
+  border-radius: 9999px;
+}
+.rose-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 114, 182, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soundwave-1,
+  .animate-soundwave-2,
+  .animate-soundwave-3,
+  .animate-soundwave-4 {
+    animation: none;
+  }
+}
